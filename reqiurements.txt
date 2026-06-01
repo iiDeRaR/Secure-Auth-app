@@ -1,0 +1,6 @@
+flask
+flask-jwt-extended
+pyodbc
+pyotp
+python-dotenv
+werkzeug
